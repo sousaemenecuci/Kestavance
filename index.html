@@ -1,0 +1,336 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kest Avance & Soluções</title>
+    <!-- Tailwind CSS para estilização rápida -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonte Inter do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        // Configuração de cores personalizadas do Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9', // Azul principal
+                            600: '#0284c7',
+                            900: '#0c4a6e', // Azul escuro
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos adicionais base */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-pattern {
+            background-color: #0c4a6e;
+            background-image: radial-gradient(#0284c7 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- Navegação (Header) -->
+    <nav class="bg-white/90 backdrop-blur-md fixed w-full z-50 border-b border-slate-200 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 bg-brand-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                        K
+                    </div>
+                    <span class="font-bold text-xl md:text-2xl tracking-tight text-slate-900">
+                        Kest Avance <span class="text-brand-600">&</span> Soluções
+                    </span>
+                </div>
+
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#inicio" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">Início</a>
+                    <a href="#sobre" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">Sobre Nós</a>
+                    <a href="#servicos" class="text-slate-600 hover:text-brand-600 font-medium transition-colors">Soluções</a>
+                    <a href="#contato" class="bg-brand-600 hover:bg-brand-500 text-white px-5 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg flex items-center gap-2">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        Fale Conosco
+                    </a>
+                </div>
+
+                <!-- Botão Menu Mobile -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-brand-600 focus:outline-none p-2">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#inicio" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 mobile-link">Início</a>
+                <a href="#sobre" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 mobile-link">Sobre Nós</a>
+                <a href="#servicos" class="block px-3 py-3 rounded-md text-base font-medium text-slate-700 hover:text-brand-600 hover:bg-slate-50 mobile-link">Soluções</a>
+                <a href="#contato" class="block px-3 py-3 mt-4 text-center rounded-md text-base font-medium bg-brand-600 text-white hover:bg-brand-500 mobile-link">
+                    Entrar em Contato
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Hero (Início) -->
+    <section id="inicio" class="pt-28 pb-16 md:pt-40 md:pb-32 hero-pattern relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-900/90 to-brand-900/95"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-brand-100 font-semibold tracking-wider uppercase text-sm mb-4 block">Estratégia & Inovação</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                    Transformando Desafios em <span class="text-brand-100">Soluções Eficientes</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 mb-10 leading-relaxed">
+                    A Kest Avance & Soluções impulsiona o crescimento do seu negócio com estratégias inovadoras e atendimento personalizado, focado nos seus resultados.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <!-- Botão do WhatsApp principal -->
+                    <a href="https://wa.me/554691138554" target="_blank" class="bg-green-500 hover:bg-green-400 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all shadow-lg hover:shadow-green-500/30 flex items-center justify-center gap-2">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        WhatsApp
+                    </a>
+                    <a href="#servicos" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-4 rounded-full font-semibold text-lg transition-all flex items-center justify-center gap-2 backdrop-blur-sm">
+                        Nossas Soluções
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="aspect-square bg-slate-100 rounded-2xl overflow-hidden relative">
+                        <!-- Imagem de Placeholder (Ilustrativa) -->
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Equipe em reunião de negócios" class="object-cover w-full h-full">
+                        <div class="absolute inset-0 bg-brand-900/10 mix-blend-multiply"></div>
+                    </div>
+                    <!-- Card flutuante para destaque -->
+                    <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl border border-slate-100 hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-brand-100 rounded-full flex items-center justify-center text-brand-600">
+                                <i data-lucide="award" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-slate-900">Excelência</p>
+                                <p class="text-sm text-slate-500">Em cada solução</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Quem Somos</h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed text-lg">
+                        A <strong class="text-brand-600">Kest Avance & Soluções</strong> nasceu com o propósito de descomplicar os processos corporativos e entregar valor real para nossos clientes.
+                    </p>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        Nossa equipe de especialistas trabalha lado a lado com sua empresa, entendendo suas dores e construindo caminhos estratégicos que levam ao avanço e ao sucesso sustentável.
+                    </p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-brand-500 flex-shrink-0 mt-0.5"></i>
+                            <span class="text-slate-700">Atendimento personalizado e focado nas suas necessidades.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-brand-500 flex-shrink-0 mt-0.5"></i>
+                            <span class="text-slate-700">Soluções inovadoras para otimização de processos.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-brand-500 flex-shrink-0 mt-0.5"></i>
+                            <span class="text-slate-700">Comprometimento com prazos e resultados.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Nossas Soluções</h2>
+                <p class="text-slate-600 text-lg">
+                    Oferecemos um portfólio completo de serviços projetados para resolver problemas complexos e impulsionar seus resultados.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Serviço 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-brand-50 rounded-xl flex items-center justify-center text-brand-600 mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="trending-up" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Consultoria Estratégica</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Análise profunda do seu negócio para identificar oportunidades de crescimento e estruturar planos de ação eficientes.
+                    </p>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-brand-50 rounded-xl flex items-center justify-center text-brand-600 mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="briefcase" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Gestão Corporativa</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Implementação de processos inteligentes para melhorar a organização, reduzir custos e otimizar o tempo da sua equipe.
+                    </p>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition-all group">
+                    <div class="w-14 h-14 bg-brand-50 rounded-xl flex items-center justify-center text-brand-600 mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Soluções Personalizadas</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Desenvolvimento de projetos sob medida, focados nas demandas específicas do seu setor e do seu mercado.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato & Footer -->
+    <footer id="contato" class="bg-brand-900 pt-20 pb-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
+                
+                <!-- Informações da Empresa -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center text-brand-900 font-bold text-xl">
+                            K
+                        </div>
+                        <span class="font-bold text-2xl tracking-tight text-white">
+                            Kest Avance
+                        </span>
+                    </div>
+                    <p class="text-brand-100 mb-6 leading-relaxed pr-4">
+                        Sua parceira ideal para transformar desafios em oportunidades. Estamos prontos para ajudar o seu negócio a avançar.
+                    </p>
+                    <div class="inline-block bg-brand-800/50 rounded-lg px-4 py-2 border border-brand-700">
+                        <span class="block text-xs text-brand-200 uppercase tracking-wider mb-1">CNPJ</span>
+                        <span class="text-white font-mono">65.836.648/0001-48</span>
+                    </div>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Navegação</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#inicio" class="text-brand-200 hover:text-white transition-colors">Início</a></li>
+                        <li><a href="#sobre" class="text-brand-200 hover:text-white transition-colors">Sobre a Empresa</a></li>
+                        <li><a href="#servicos" class="text-brand-200 hover:text-white transition-colors">Nossas Soluções</a></li>
+                    </ul>
+                </div>
+
+                <!-- Canais de Contato -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Fale Conosco</h4>
+                    <ul class="space-y-4">
+                        <!-- WhatsApp -->
+                        <li>
+                            <a href="https://wa.me/554691138554" target="_blank" class="flex items-center gap-4 p-3 rounded-xl bg-brand-800/30 hover:bg-brand-800/60 border border-transparent hover:border-brand-700 transition-all group">
+                                <div class="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center text-green-400 group-hover:bg-green-500 group-hover:text-white transition-colors">
+                                    <i data-lucide="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-brand-200">WhatsApp</span>
+                                    <span class="text-white font-medium">(46) 9113-8554</span>
+                                </div>
+                            </a>
+                        </li>
+                        <!-- Email -->
+                        <li>
+                            <a href="mailto:kestavanve@gmail.com" class="flex items-center gap-4 p-3 rounded-xl bg-brand-800/30 hover:bg-brand-800/60 border border-transparent hover:border-brand-700 transition-all group">
+                                <div class="w-10 h-10 bg-brand-500/20 rounded-lg flex items-center justify-center text-brand-400 group-hover:bg-brand-500 group-hover:text-white transition-colors">
+                                    <i data-lucide="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-brand-200">E-mail</span>
+                                    <span class="text-white font-medium">kestavanve@gmail.com</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-brand-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-brand-300 text-sm text-center md:text-left">
+                    &copy; 2026 Kest Avance & Soluções. Todos os direitos reservados.
+                </p>
+                <div class="text-brand-300 text-sm text-center md:text-right">
+                    CNPJ: 65.836.648/0001-48
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts interativos -->
+    <script>
+        // Inicializa os ícones do Lucide
+        lucide.createIcons();
+
+        // Lógica do Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        const navbar = document.getElementById('navbar');
+
+        // Alternar menu
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fechar menu ao clicar em um link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Sombra no cabeçalho ao rolar a página
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-sm');
+            } else {
+                navbar.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
+
+```
